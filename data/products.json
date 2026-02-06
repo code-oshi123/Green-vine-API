@@ -1,0 +1,42 @@
+{
+  "products": [
+    {
+      "id": "P001",
+      "name": "Organic Tomatoes",
+      "category": "Vegetables",
+      "price": 3.99,
+      "description": "Fresh organic tomatoes from local farms",
+      "stock": 50,
+      "unit": "kg"
+    },
+    {
+      "id": "P002",
+      "name": "Fresh Strawberries",
+      "category": "Fruits",
+      "price": 5.49,
+      "description": "Sweet strawberries picked this morning",
+      "stock": 30,
+      "unit": "box"
+    },
+    {
+      "id": "P003",
+      "name": "Fresh Lettuce",
+      "category": "Vegetables",
+      "price": 2.99,
+      "description": "",
+      "stock": 0,
+      "unit": "unit",
+      "createdAt": "2026-01-25T13:20:53.405Z"
+    },
+    {
+      "id": "P004",
+      "name": "Fresh Cabana",
+      "category": "Vegetables",
+      "price": 2.99,
+      "description": "Crispy organic lettuce",
+      "stock": 40,
+      "unit": "head",
+      "createdAt": "2026-02-05T17:22:09.940Z"
+    }
+  ]
+}

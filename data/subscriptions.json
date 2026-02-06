@@ -1,0 +1,20 @@
+{
+  "subscriptions": [
+    {
+      "id": "S001",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "plan": "basic",
+      "subscribedAt": "2026-01-15T10:30:00Z",
+      "status": "active"
+    },
+    {
+      "id": "S002",
+      "name": "Alice Johnson",
+      "email": "alice@greenvine.com",
+      "plan": "premium",
+      "subscribedAt": "2026-01-25T13:31:03.287Z",
+      "status": "active"
+    }
+  ]
+}
