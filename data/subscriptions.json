@@ -15,6 +15,22 @@
       "plan": "premium",
       "subscribedAt": "2026-01-25T13:31:03.287Z",
       "status": "active"
+    },
+    {
+      "id": "S003",
+      "name": "Jason Johnson",
+      "email": "jason@greenvine.com",
+      "plan": "premium",
+      "subscribedAt": "2026-02-07T10:49:24.802Z",
+      "status": "active"
+    },
+    {
+      "id": "S004",
+      "name": "Bob Smith",
+      "email": "vegetables@gmail.com",
+      "plan": "basic",
+      "subscribedAt": "2026-02-07T11:08:01.202Z",
+      "status": "active"
     }
   ]
 }

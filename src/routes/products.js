@@ -1,7 +1,6 @@
 /**
  * Product Routes
  * Handles all product-related endpoints
- * Uses Express Router for modular route handling
  */
 
 const express = require('express');
@@ -33,11 +32,8 @@ router.get('/', async (req, res, next) => {
       count: products.length,
       data: products
     });
-    // Retrieve from local storage
-    const storedData = JSON.parse(localStorage.getItem("products"));
-    
   } catch (error) {
-    next(error); // Pass error to error handler middleware
+    next(error);
   }
 });
 
@@ -104,10 +100,7 @@ router.post('/', validateProduct, async (req, res, next) => {
     // Add to products array
     data.products.push(newProduct);
 
-    // Save to local storage
-    localStorage.setItem("products", JSON.stringify(data));
-
-    // Save to file
+    // Save to file using writeData (NOT localStorage!)
     await writeData('products.json', data);
 
     // Return 201 Created with the new product

@@ -20,24 +20,23 @@
     },
     {
       "id": "P003",
-      "name": "Fresh Lettuce",
+      "name": "Organic Guvava",
       "category": "Vegetables",
       "price": 2.99,
-      "description": "",
-      "stock": 0,
-      "unit": "unit",
-      "createdAt": "2026-01-25T13:20:53.405Z"
+      "description": "Fresh crispy Guvava",
+      "stock": 40,
+      "unit": "head",
+      "createdAt": "2026-02-07T11:03:04.481Z"
     },
     {
       "id": "P004",
-      "name": "Fresh Cabana",
+      "name": "Organic Papaya",
       "category": "Vegetables",
       "price": 2.99,
-      "description": "Crispy organic lettuce",
+      "description": "Fresh crispy Papaya",
       "stock": 40,
       "unit": "head",
-      "createdAt": "2026-02-05T17:22:09.940Z"
+      "createdAt": "2026-02-07T11:03:45.659Z"
     }
   ]
 }
-
