@@ -279,7 +279,8 @@ The API returns consistent error responses:
 
 ## 👨‍💻 Author
 
-[Your Name] - Urban Harvest Project
+Ushani Perera - Urban Harvest Project
+CB014599
 
 ---
 
